@@ -305,6 +305,7 @@ a.glance-cell:hover { background: var(--code); }
 .glance-top > div { min-width: 0; }
 .glance-stat p { margin: 2px 0; }
 .glance-delta { font-size: clamp(2.1rem, 3vw + 1rem, 3.2rem); line-height: 1.05; color: var(--fds-text); white-space: nowrap; }
+.glance-stat .glance-delta { margin-bottom: 0.3em; }   /* room below the subscript k */
 .glance-bars-title { margin: 0 0 4px; }
 .g-sick-text { color: var(--sick); }
 .g-band { fill: var(--muted); fill-opacity: 0.18; }

@@ -76,9 +76,11 @@ function miniPlan(geo) {
     svg.append(s("line", { x1: y - 0.13, y1: 2.75, x2: y - 0.13, y2: 3.55, class: "beam sick" }),
                s("line", { x1: y + 0.13, y1: 2.75, x2: y + 0.13, y2: 3.55, class: "beam lem" }));
   }
-  // smoke path F1 -> F2 -> FC -> F3
+  // smoke path F1 -> F2 -> FC -> F3; the first arrow starts at the fire, its head lies wholly in F2;
+  // the arrows in F2 and F3 are mirror images about the middle of the corridor (x = 9.45); the corridor
+  // arrow is centred in FC (x 7.85-11.05, y 0-1.05; the head reaches about 0.1 past the path end)
   const path = (d) => s("path", { d, class: "g-path", "marker-end": "url(#g-arrow)" });
-  svg.append(path("M2.9,2.3 Q3.6,1.4 4.6,1.25"), path("M5.6,1.6 Q6.6,0.6 7.6,0.5"), path("M8.4,0.45 L10.6,0.45"),
+  svg.append(path(`M${fx + 0.2},${fy - 0.15} Q3.4,1.15 5.05,1.25`), path("M6.5,1.4 Q6.8,0.6 7.5,0.5"), path("M8.35,0.525 L10.45,0.525"),
              path("M11.4,0.5 Q12.1,0.6 12.4,1.4"));
   return svg;
 }
