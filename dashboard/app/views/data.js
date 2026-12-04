@@ -41,7 +41,7 @@ export async function render(root, { params, meta, load, setParams, views }) {
       "pip install -r requirements.txt",
       "python run_all.py figures --committed   # figures, tables, numbers from the committed data",
       "python scripts/timeseries.py           # time series against their SHA256SUMS",
-      "python scripts/build_dashboard_data.py # this dashboard's data (--check: compare only)",
+      "python scripts/build_dashboard_data.py # the Data Explorer's data (--check: compare only)",
       "cd dashboard && python -m http.server   # view locally at http://localhost:8000",
     ].join("\n"))),
 
@@ -49,7 +49,7 @@ export async function render(root, { params, meta, load, setParams, views }) {
     numbersBlock(nums, params, setParams),
 
     h("h2", { id: "tests" }, "Test names"),
-    h("p", { class: "note" }, "The dashboard names each test after its series, numbered in the order the tests were run. " +
+    h("p", { class: "note" }, "The Data Explorer names each test after its series, numbered in the order the tests were run. " +
       "The package files keep the ids of the test log, which count the repetitions within an instrument setup " +
       "(S1–S4: where the tripod LEM in F2 and the SICK stood)."),
     table({
@@ -61,7 +61,7 @@ export async function render(root, { params, meta, load, setParams, views }) {
         r.date, r.t0_local.slice(0, 5), r.setup_text]),
     }),
 
-    h("h2", { id: "files" }, "Files of this dashboard"),
+    h("h2", { id: "files" }, "Files of the Data Explorer"),
     h("p", { class: "note" }, "Sizes and checksums of every file below, and of every source file, are listed in ",
       h("a", { href: "data/manifest.json", download: "manifest.json" }, h("code", {}, "data/manifest.json")),
       ". The chart library is copied in rather than generated (",

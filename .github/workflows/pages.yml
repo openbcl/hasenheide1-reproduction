@@ -1,15 +1,15 @@
-# Publishes the interactive dashboard (dashboard/) on GitHub Pages:
+# Publishes the Data Explorer (dashboard/) on GitHub Pages:
 # https://openbcl.github.io/hasenheide1-reproduction/
 #
 # Runs on every push to main (the released package; until v1.0.0 the preview branch
 # "dashboard"), or when started by hand (Actions ->
-# "Dashboard on GitHub Pages" -> Run workflow; GitHub offers that only once this file is on
+# "Data Explorer on GitHub Pages" -> Run workflow; GitHub offers that only once this file is on
 # main). Pages must be enabled once (Settings -> Pages -> Source: GitHub Actions), and the
 # environment github-pages must allow the publishing branch (Settings -> Environments ->
 # github-pages -> Deployment branches). Only the staged copy of dashboard/ is published,
 # never the rest of the repository. A site built from any branch but main says on every
 # page that it is a preview, not a release.
-name: Dashboard on GitHub Pages
+name: Data Explorer on GitHub Pages
 
 on:
   workflow_dispatch:
@@ -37,7 +37,7 @@ jobs:
           cache: pip
       - name: Install the pinned environment
         run: pip install -r requirements.txt
-      - name: The committed dashboard data match the committed files
+      - name: The committed Data Explorer data match the committed files
         run: python scripts/build_dashboard_data.py --check
       - name: Stage dashboard/ with a version on every file reference
         run: |

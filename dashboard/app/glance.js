@@ -137,7 +137,7 @@ export function glanceBlock(meta, geo) {
     h("p", { class: "caption" }, "Key result at a glance, after the paper's graphical abstract. " +
       `Select a panel: the peak pairs and the bias factor open the validation (${REF.figScatter}), the plan opens the ` +
       `apartment's plan and section below, the transmissometer line the LEM–SICK comparison, the bars the sensitivity ` +
-      `(${REF.figTornado}). Numbers from the dashboard data, checked against the paper when the dashboard is built.`));
+      `(${REF.figTornado}). Numbers from the Data Explorer's data, checked against the paper when it is built.`));
 }
 
 // The mini plan opens the overview's folded plan and section and scrolls to it; its link

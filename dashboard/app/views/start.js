@@ -39,7 +39,7 @@ export async function render(root, { params, meta, views, load }) {
           `line-of-sight beam for each transmissometer, FDS reproduces the extinction to a bias factor of ${v("valFdsDeltaExtinction")}, ` +
           "well below the factor two-to-five of an earlier single-corridor validation, and follows the upper-layer " +
           `temperature and smoke-layer descent at bias factors of ${v("valFdsDeltaUpperLayerT")} and ${v("valFdsDeltaLayerHeight")}.`),
-        h("footer", {}, "Abstract of the paper, verbatim; the values from numbers.tex, checked when the dashboard is built"))),
+        h("footer", {}, "Abstract of the paper, verbatim; the values from numbers.tex, checked when the Data Explorer is built"))),
 
     fold("study", "The study: apartment, instruments and test series",
       `${REF.figApartment}, ${REF.tabExperiments}, ${REF.tabAmbient}`,
@@ -76,7 +76,7 @@ export async function render(root, { params, meta, views, load }) {
         "shown scaled to 638 nm unless stated"))),
 
     fold("more", "More in the paper", "Supplementary Material",
-    h("p", { class: "note" }, "This dashboard keeps to the main results. The Supplementary Material (SM) and the " +
+    h("p", { class: "note" }, "The Data Explorer keeps to the main results. The Supplementary Material (SM) and the " +
       "reproduction package hold the rest:"),
     h("ul", { class: "note" },
       h("li", {}, `${REF.smFloorPlan}, ${REF.figPhotos}, ${REF.figS_photos}: floor plan and photographs (in the paper only)`),

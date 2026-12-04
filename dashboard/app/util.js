@@ -286,7 +286,7 @@ export function chartCsv(gd, source) {
 }
 
 // Plotly config with the download buttons: PNG and SVG (print theme) and the data as CSV
-export function plotConfig(filename, source = "Hasenheide dashboard; data from the reproduction package") {
+export function plotConfig(filename, source = "Hasenheide Data Explorer; data from the reproduction package") {
   const btn = (name, title, icon, click) => ({ name, title, icon, click });
   const P = window.Plotly;
   return {

@@ -311,9 +311,9 @@ literals rather than recomputed here, so a reproducer is not misled:
   batch (0.7179 kg/l at 15 °C, supplier's certificate of analysis), which reproduce the
   `h/D` ranges of Table 1.
 
-## Dashboard
+## Data Explorer
 
-`dashboard/` is a static, interactive companion to the paper: the key result with its
+The Data Explorer (`dashboard/`) is a static, interactive companion to the paper: the key result with its
 numbers, the apartment plan with the instruments, the extinction per room and height
 measured against FDS (Figures 4 and 6), the validation statistics (Figure 5), the LEM–SICK
 cross-check, the model inputs and the sensitivity study (Figure 3, Table 4, Figure 7), a
